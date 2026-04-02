@@ -26,3 +26,4 @@ The pipeline follows a medallion architecture:
 - Python
 - SQL
 - Delta Lake
+- Gen AI
